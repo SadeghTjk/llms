@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@source "../../../content/**/*";
+
+@theme static {
+  --container-8xl: 90rem;
+  --font-sans: 'Vazirmatn', 'Public Sans', sans-serif;
+
+  --color-emerald-50: #ecfdf5;
+  --color-emerald-100: #d1fae5;
+  --color-emerald-200: #a7f3d0;
+  --color-emerald-300: #6ee7b7;
+  --color-emerald-400: #34d399;
+  --color-emerald-500: #10b981;
+  --color-emerald-600: #059669;
+  --color-emerald-700: #047857;
+  --color-emerald-800: #065f46;
+  --color-emerald-900: #064e3b;
+  --color-emerald-950: #022c22;
+}
+
+:root {
+  --ui-container: var(--container-8xl);
+}
+
+html {
+  font-feature-settings: "ss01" on, "cv11" on;
+}
+
+/* Keep code LTR inside RTL pages */
+:where(:not(pre) > code),
+:where(pre),
+:where(pre code) {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}
